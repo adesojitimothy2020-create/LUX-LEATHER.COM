@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us - LUXE</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- ================= NAVIGATION ================= -->
+<header>
+
+  <div class="logo">
+    <img src="images/logo.jpg.png" alt="LUX Logo">
+    <span>LUX LEATHER</span>
+  </div>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+  </nav>
+
+</header>
+</header>
+
+<!-- ================= CONTACT SECTION ================= -->
+<section class="contact-section">
+
+  <h1>Get In Touch</h1>
+
+  <form class="contact-form" onsubmit="sendMessage(event)">
+
+    <label>Name</label>
+    <input type="text" placeholder="Your Name">
+
+    <label>Email</label>
+    <input type="email" placeholder="Your Email">
+
+    <label>Message</label>
+    <textarea placeholder="Your Message"></textarea>
+
+    <button type="submit">SEND MESSAGE</button>
+
+  </form>
+
+  <!-- SUCCESS MESSAGE -->
+  <p id="success-msg" style="display:none; color:#D4AF37; margin-top:20px;">
+    Thank you for contacting LUX LEATHER. Your message has been received.
+  </p>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+
+  <div class="footer-brand-section">
+
+    <div class="footer-logo">
+      <img src="images/logo.jpg.png" alt="LUX Logo">
+    </div>
+
+    <p class="footer-tagline">
+      Handcrafted luxury leather goods made in Lagos, Nigeria.
+    </p>
+
+    <div class="footer-social">
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-x-twitter"></i></a>
+      <a href="#"><i class="fab fa-whatsapp"></i></a>
+    </div>
+
+  </div>
+
+  <div class="footer-links">
+
+    <h4>Quick Links</h4>
+
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="about.html">About Us</a>
+    <a href="contact.html">Contact</a>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 LUX LEATHER. All Rights Reserved.</p>
+  </div>
+
+</footer>
+</footer>
+
+<script>
+function sendMessage(event) {
+    event.preventDefault();
+
+    document.getElementById("success-msg").style.display = "block";
+
+    document.querySelector(".contact-form").reset();
+}
+</script>
+
+</body>
+</html>
